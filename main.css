@@ -1,0 +1,46 @@
+/*
+ * Arquivo: main.css
+ * Estilos personalizados para o projeto "Lançamento de Livros"
+ */
+
+/* Estilo para a imagem do Carousel: garante altura consistente e corte */
+.carousel-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Estilo para o Card (Livro) */
+.livro-card {
+    /* Transições suaves para o efeito de hover */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px; /* Borda arredondada suave */
+}
+
+/* Efeito de hover: levanta o card e adiciona uma sombra colorida */
+.livro-card:hover {
+    transform: translateY(-5px); /* Move o card 5px para cima */
+    /* Sombra com uma cor sutil do sucesso do Bootstrap (verde) */
+    box-shadow: 0 10px 20px rgba(25, 135, 84, 0.4) !important;
+}
+
+/* Estilo para a imagem do Card (Capa do Livro): define proporção e corte */
+.card-capa {
+    /* Altura para simular a proporção de uma capa de livro */
+    height: 300px; 
+    object-fit: cover; /* Garante que a imagem preencha a área */
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom: 1px solid #e0e0e0; /* Linha de separação discreta */
+}
+
+/* Estilos Opcionais para a seção Newsletter */
+.bg-light .form-control {
+    border-radius: 20px;
+    padding: 10px 15px;
+    border-color: #0d6efd; /* Borda azul primária */
+}
+
+.bg-light .btn-primary {
+    border-radius: 20px;
+    font-weight: bold;
+}
